@@ -1,0 +1,6 @@
+{
+  "name": "المستشار عطيه — العقل المدني المصري",
+  "description": "Exclusive Egyptian Civil Law Intelligence & Self-Repair System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
